@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "",
+  "buildCommand": "node scripts/qualify-plowwow-links.mjs",
   "outputDirectory": "site",
   "trailingSlash": true,
   "headers": [
